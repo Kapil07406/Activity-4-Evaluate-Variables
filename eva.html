@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Evaluate Variables</title>
+</head>
+
+<body>
+
+    <h1>Evaluate Function</h1>
+
+    <p id="output"></p>
+
+    <script>
+
+        let a = 10;
+        let b = 20;
+
+        let expression = "a + b";
+
+        let result = eval(expression);
+
+        document.getElementById("output").innerHTML =
+            "Expression: " + expression +
+            "<br>Result: " + result;
+
+    </script>
+
+</body>
+
+</html>
